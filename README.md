@@ -6,7 +6,7 @@
 
 **Plataforma moderna de comunicação em tempo real: Voz Cristalina, Transmissão de Tela em até 1080p 60 FPS com Áudio Nativo e Salas de Cinema Sincronizadas.**
 
-[![Versão](https://img.shields.io/badge/versão-v1.3.0-8b5cf6?style=for-the-badge)](https://github.com/ErickSantana10/jolt/releases)
+[![Versão](https://img.shields.io/github/v/release/ErickSantana10/jolt?style=for-the-badge&label=versão&color=8b5cf6)](https://github.com/ErickSantana10/jolt/releases)
 [![Windows Desktop](https://img.shields.io/badge/Windows-Portátil_.EXE-d946ef?style=for-the-badge&logo=windows)](https://github.com/ErickSantana10/jolt/releases/latest/download/Jolt-Windows.exe)
 [![WebRTC](https://img.shields.io/badge/WebRTC-P2P_%2B_TURN-10b981?style=for-the-badge)](https://webrtc.org/)
 [![Supabase](https://img.shields.io/badge/PostgreSQL-Supabase_Cloud-3ecf8e?style=for-the-badge&logo=supabase)](https://supabase.com/)
@@ -23,6 +23,22 @@
 O **Jolt** é uma aplicação completa de comunicação por voz, vídeo, chat e entretenimento sincronizado projetada para comunidades e grupos de amigos que buscam **baixa latência**, **qualidade de imagem de até 1080p 60 FPS** e uma **interface limpa em tons violeta/neon**.
 
 Diferente de soluções convencionais, o **Jolt** funciona de forma híbrida e sincronizada entre o **Navegador Web** e o **Aplicativo Desktop Nativo para Windows (Electron)**, contando com captura de áudio de sistema via **WASAPI Loopback**, proteção inteligente **Anti-Eco**, seletor completo de dispositivos de entrada/saída e atualizador integrado em 1 clique.
+
+---
+
+## 📸 Capturas de Tela
+
+**Sala de cinema sincronizada**
+
+![Sala de cinema sincronizada com chat ao lado](docs/sala-de-cinema.jpg)
+
+**Chat em tempo real**
+
+![Canal de texto com lista de membros](docs/chat.jpg)
+
+**Criação de servidores**
+
+![Janela de criação de servidor](docs/criar-servidor.jpg)
 
 ---
 
